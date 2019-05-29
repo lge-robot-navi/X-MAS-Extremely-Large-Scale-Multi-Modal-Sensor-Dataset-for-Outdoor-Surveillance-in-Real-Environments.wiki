@@ -2,7 +2,7 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 
 
 # 참여기관 (책임자)
-한국로봇융합연구원 (최영호)
+LG전자
 
 # 목표
 ### 동시 관제 에이전트 수
