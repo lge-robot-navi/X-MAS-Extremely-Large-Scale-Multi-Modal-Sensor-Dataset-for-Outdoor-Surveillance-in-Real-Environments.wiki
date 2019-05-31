@@ -10,7 +10,6 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 * 매초당 관제 및 스케줄링이 가능한 이동/고정형 감시 에이전트의 총 대수 (10대 이상)
 
 # 과제
-* 멀티에이전트 지능형 관제 시스템
-* 멀티모달 감시 데이터 관리
-* 멀티에이전트 스케줄링
-* Human in the Loop 피드백
+* 정보 분석 시스템 설계/구현
+* 멀티모달 감시 데이터 관리 (MaMS - Multi-Agent Monitoring System)
+* 실외 이상 상황 DB 정제/태깅
