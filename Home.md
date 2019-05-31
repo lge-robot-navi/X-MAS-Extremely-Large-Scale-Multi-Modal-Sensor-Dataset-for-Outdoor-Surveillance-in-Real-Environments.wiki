@@ -2,8 +2,8 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 
 
 # 참여기관 (책임자)
-* LG전자 백승민 전문연구위원
-* ![](https://www.lge.co.kr/lgekor/main.do)
+* LG전자 백승민 수석연구위원(상무)
+* ![](https://www.lge.co.kr/lgekor/asset/company/images/about/ci_img03.jpg)
 
 # 목표
 ### 동시 관제 에이전트 수
