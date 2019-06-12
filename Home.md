@@ -3,13 +3,13 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 
 # 참여기관
 * ![](https://www.lge.co.kr/lgekor/asset/company/images/about/ci_img03.jpg)
-* 백승민 수석연구위원(상무)
-* 노동기 책임연구원
-* 박중태 책임연구원
-* 양원근 책임연구원
-* 원창빈 책임연구원
-* 이재광 책임연구원
-* 박성연 선임연구원
+* 백승민 수석연구위원(상무) (seungmin2.baek@lge.com)
+* 노동기 책임연구원 (dongki.noh@lge.com)
+* 박중태 책임연구원 (joongtae.park@lge.com)
+* 양원근 책임연구원 (wonkeun.yang@lge.com)
+* 원창빈 책임연구원 (changbin.won@lge.com)
+* 이재광 책임연구원 (jaekwang3d.lee@lge.com)
+* 박성연 선임연구원 (sungyeon.park@lge.com)
 * 정우성 (daniel.jung@ocube.co.kr)
 * 이대운 책임 (dwlee@ocube.co.kr)
 
