@@ -1,9 +1,17 @@
 Welcome to the Intelligent-Information-Analysis-Platform wiki!
 
 
-# 참여기관 (책임자)
-* LG전자 백승민 수석연구위원(상무)
+# 참여기관
 * ![](https://www.lge.co.kr/lgekor/asset/company/images/about/ci_img03.jpg)
+* 백승민 수석연구위원(상무)
+* 노동기 책임연구원
+* 박중태 책임연구원
+* 양원근 책임연구원
+* 원창빈 책임연구원
+* 이재광 책임연구원
+* 박성연 선임연구원
+* 정우성 (daniel.jung@ocube.co.kr)
+* 이대운 책임 (dwlee@ocube.co.kr)
 
 # 목표
 ### 동시 관제 에이전트 수
