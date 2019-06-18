@@ -1,7 +1,5 @@
-# 상위 설계도 (High Level Design)
-
-
-
+![](https://github.com/lge-robot-navi/Intelligent-Information-Analysis-Platform/blob/master/2_SW_architeture/SDMS/SDMS_code_ratio.PNG)
+![](https://github.com/lge-robot-navi/Intelligent-Information-Analysis-Platform/blob/master/2_SW_architeture/SDMS/SDMS_package.png)
 
 ## 상호 참조
 * 양방향 의존성 → 단방향 의존성으로 단순화
