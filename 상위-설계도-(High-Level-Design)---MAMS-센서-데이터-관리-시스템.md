@@ -1,6 +1,5 @@
-# 상세 설계도 (Low Level Design)
-
-
+![](https://github.com/lge-robot-navi/Intelligent-Information-Analysis-Platform/blob/master/2_SW_architeture/MAMS/MAMS_code_ratio.PNG)
+![](https://github.com/lge-robot-navi/Intelligent-Information-Analysis-Platform/blob/master/2_SW_architeture/MAMS/MAMS_package.png)
 
 ## 상호 참조
 * 양방향 의존성 → 단방향 의존성으로 단순화
