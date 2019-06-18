@@ -1,0 +1,1 @@
+![](https://github.com/lge-robot-navi/Intelligent-Information-Analysis-Platform/blob/master/2_SW_architeture/MAMS/MAMS_class.png)
