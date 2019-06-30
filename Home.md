@@ -21,3 +21,9 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 * 정보 분석 시스템 설계/구현
 * 멀티모달 감시 데이터 관리 (MaMS - Multi-Agent Monitoring System)
 * 실외 이상 상황 DB 정제/태깅
+
+# 클라우드 웹사이트
+* 실시간 모니터링 메인화면(DB처리)
+  * http://175.197.51.165:52000/monitoring/test/map
+* 실시간 이상상황 이력 조회.
+  * http://175.197.51.165:52000/monitoring/system/event/list?startDt=2019-04-01&endDt=2019-05-31
