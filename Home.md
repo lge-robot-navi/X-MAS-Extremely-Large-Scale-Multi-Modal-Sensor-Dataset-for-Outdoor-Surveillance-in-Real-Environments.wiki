@@ -10,7 +10,7 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 * 원창빈 책임연구원 (changbin.won@lge.com)
 * 이재광 책임연구원 (jaekwang3d.lee@lge.com)
 * 박성연 선임연구원 (sungyeon.park@lge.com)
-* 정우성 (daniel.jung@ocube.co.kr)
+* 정우성 이사 (daniel.jung@ocube.co.kr)
 * 이대운 책임 (dwlee@ocube.co.kr)
 
 # 목표
