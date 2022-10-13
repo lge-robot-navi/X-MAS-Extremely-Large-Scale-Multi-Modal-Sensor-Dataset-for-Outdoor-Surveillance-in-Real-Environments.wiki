@@ -3,7 +3,7 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 
 # 참여기관
 * ![](https://www.lge.co.kr/lgekor/asset/company/images/about/ci_img03.jpg)
-* 백승민 수석연구위원(상무) (seungmin2.baek@lge.com)
+* 백승민 상무 (seungmin2.baek@lge.com)
 * 노동기 책임연구원 (dongki.noh@lge.com)
 * 박중태 책임연구원 (joongtae.park@lge.com)
 * 양원근 책임연구원 (wonkeun.yang@lge.com)
