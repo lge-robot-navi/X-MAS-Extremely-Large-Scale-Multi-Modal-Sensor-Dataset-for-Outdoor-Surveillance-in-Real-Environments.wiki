@@ -1,7 +1,7 @@
 Welcome to the Intelligent-Information-Analysis-Platform wiki!
 
 
-# 참여기관
+# Organizations and participants
 * ![](https://www.lge.co.kr/lgekor/asset/company/images/about/ci_img03.jpg)
 * Seungmin Baek VP (seungmin2.baek@lge.com)
 * DongKi Noh Chief Eng`r (dongki.noh@lge.com)
