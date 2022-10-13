@@ -10,13 +10,13 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 * 이대운 책임 (dwlee@ocube.co.kr)
 
 # Goals
-### 동시 관제 에이전트 수
-* 매초당 관제 및 스케줄링이 가능한 이동/고정형 감시 에이전트의 총 대수 (10대 이상)
+### Number of simultaneous monitoring agents
+* Total number of mobile/fixed monitoring agents that can be controlled and scheduled per second (10 or more)
 
-# 과제
-* 정보 분석 시스템 설계/구현
-* 멀티모달 감시 데이터 관리 (MaMS - Multi-Agent Monitoring System)
-* 실외 이상 상황 DB 정제/태깅
+# assignment
+* Information analysis system design/implementation
+* Multi-modal monitoring data management (MaMS - Multi-Agent Monitoring System)
+* Outdoor abnormal situation DB purification/tagging
 
 # 클라우드 웹사이트
 * 실시간 모니터링 메인화면(DB처리)
