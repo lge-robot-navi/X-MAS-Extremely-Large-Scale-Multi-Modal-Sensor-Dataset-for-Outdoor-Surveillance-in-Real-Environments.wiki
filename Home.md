@@ -13,9 +13,9 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 ### Number of simultaneous monitoring agents
 * Total number of mobile/fixed monitoring agents that can be controlled and scheduled per second (10 or more)
 
-# assignment
+# Assignment
 * Information analysis system design/implementation
-* Multi-modal monitoring data management (MaMS - Multi-Agent Monitoring System)
+* Multi-modal monitoring data management (MAMS - Multi-Agent Monitoring System)
 * Outdoor abnormal situation DB purification/tagging
 
 # 클라우드 웹사이트
