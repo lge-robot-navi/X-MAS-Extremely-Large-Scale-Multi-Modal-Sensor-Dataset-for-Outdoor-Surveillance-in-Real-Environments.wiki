@@ -5,7 +5,6 @@ Welcome to the Intelligent-Information-Analysis-Platform wiki!
 * ![](https://www.lge.co.kr/lgekor/asset/company/images/about/ci_img03.jpg)
 * Seungmin Baek VP (seungmin2.baek@lge.com)
 * DongKi Noh Chief Eng`r (dongki.noh@lge.com)
-* 양원근 책임연구원 (wonkeun.yang@lge.com)
 * 이재광 책임연구원 (jaekwang3d.lee@lge.com)
 * 정우성 이사 (daniel.jung@ocube.co.kr)
 * 이대운 책임 (dwlee@ocube.co.kr)
